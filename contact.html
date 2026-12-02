@@ -1,347 +1,58 @@
-
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111311">
 <title>Contact — Aaron Li</title>
-
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
-
-:root {
-  --background: #F8F7F2;
-  --green: #183C34;
-  --muted: #688577;
-  --text: #26332E;
-  --border: #DDE3DA;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: var(--background);
-  color: var(--text);
-  font-family: 'DM Sans', Arial, sans-serif;
-  line-height: 1.7;
-}
-
-nav {
-  max-width: 1200px;
-  margin: auto;
-  padding: 25px 6%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-
-nav .logo {
-  font-family: 'Manrope', sans-serif;
-  font-size: 24px;
-  font-weight: 800;
-  color: var(--green);
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-  flex-wrap: wrap;
-}
-
-a {
-  color: var(--green);
-  text-decoration: none;
-}
-
-.nav-links a {
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.nav-links a:hover {
-  color: var(--muted);
-}
-
-.nav-links .active {
-  background: var(--green);
-  color: white;
-  padding: 10px 20px;
-  border-radius: 8px;
-}
-
-header {
-  border-bottom: 1px solid var(--border);
-}
-
-main {
-  max-width: 1200px;
-  margin: auto;
-  padding: 80px 6%;
-}
-
-.label {
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-h1, h2, h3 {
-  font-family: 'Manrope', Arial, sans-serif;
-  color: var(--green);
-  line-height: 1.2;
-}
-
-h1 {
-  font-size: clamp(48px, 7vw, 88px);
-  letter-spacing: -3px;
-  margin: 15px 0 24px;
-}
-
-h2 {
-  font-size: clamp(30px, 4vw, 44px);
-  letter-spacing: -1px;
-  margin: 12px 0;
-}
-
-h3 {
-  font-size: 23px;
-  margin: 18px 0 12px;
-}
-
-.intro {
-  font-size: 19px;
-  max-width: 650px;
-  color: #52635B;
-}
-
-.contact-details {
-  display: flex;
-  gap: 50px;
-  flex-wrap: wrap;
-  margin: 40px 0 65px;
-}
-
-.contact-details span {
-  display: block;
-  font-size: 12px;
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-bottom: 7px;
-}
-
-.contact-details a {
-  font-size: 18px;
-  font-weight: 600;
-  overflow-wrap: anywhere;
-}
-
-.contact-details a:hover {
-  text-decoration: underline;
-}
-
-.help-section {
-  border-top: 1px solid var(--border);
-  padding-top: 50px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  margin-top: 32px;
-}
-
-.card {
-  background: #FFFFFF;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 30px;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(24,60,52,0.08);
-}
-
-.number {
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: var(--muted);
-}
-
-.card p {
-  color: #52635B;
-  font-size: 15px;
-  flex-grow: 1;
-}
-
-.card a {
-  margin-top: 16px;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.card a:hover {
-  text-decoration: underline;
-}
-
-footer {
-  border-top: 1px solid var(--border);
-  text-align: center;
-  color: var(--muted);
-  font-size: 13px;
-  padding: 25px;
-}
-
-@media (max-width: 800px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  main {
-    padding-top: 45px;
-    padding-bottom: 45px;
-  }
-
-  .nav-links {
-    gap: 16px;
-  }
-
-  .contact-details {
-    flex-direction: column;
-    gap: 20px;
-  }
-}
-</style>
+<link rel="stylesheet" href="styles.css?v=dark1">
 </head>
-
 <body>
-
-<header>
-  <nav>
-    <a class="logo" href="index.html">Aaron Li.</a>
-
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#projects">Projects</a>
-      <a class="active" href="contact.html">Contact</a>
-    </div>
+<header class="site-header">
+  <a class="brand" href="./index.html">Aaron Li.</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="./index.html">Home</a>
+    <a href="./index.html#about">About</a>
+    <a href="./index.html#projects">Projects</a>
+    <a href="./contact.html" aria-current="page">Contact</a>
   </nav>
 </header>
-
-<main>
-
-  <section>
+<main class="contact-main">
+  <section aria-labelledby="contact-heading">
     <p class="label">04 / Get in touch</p>
-
-    <h1>Let's connect.</h1>
-
-    <p class="intro">
-      Have a question, a project idea, or simply want
-      to learn something together? Feel free to reach out.
-    </p>
-
+    <h1 id="contact-heading">Let's connect.</h1>
+    <p class="lead">Have a question, a project idea, or simply want to learn something together? Feel free to reach out.</p>
     <div class="contact-details">
-
-      <div>
-        <span>Tel</span>
-        <a href="tel:+8618121077909">
-          +86 181 2107 7909
-        </a>
-      </div>
-
-      <div>
-        <span>E-mail</span>
-        <a href="mailto:Aaronli@moonshotacademy.cn">
-          Aaronli@moonshotacademy.cn
-        </a>
-      </div>
-
+      <div><p class="label">Tel</p><a href="tel:+8618121077909">+86 181 2107 7909</a></div>
+      <div><p class="label">E-mail</p><a href="mailto:Aaronli@moonshotacademy.cn">Aaronli@moonshotacademy.cn</a></div>
     </div>
   </section>
-
-  <section class="help-section">
-
+  <section class="help-section" aria-labelledby="help-heading">
     <p class="label">Learn &amp; practice together</p>
-
-    <h2>How can I help you?</h2>
-
-    <p class="intro">
-      Three ways we can learn, practice, and explore together.
-    </p>
-
-    <div class="cards">
-
-      <article class="card">
-        <span class="number">01 / FISHING</span>
-
+    <h2 id="help-heading">How can I help you?</h2>
+    <p class="lead">Three ways we can learn, practice, and explore together.</p>
+    <div class="help-grid">
+      <article class="help-card">
+        <p class="label">01 / Fishing</p>
         <h3>Fishing with Aaron</h3>
-
-        <p>
-          Learn casting, tackle selection, lure techniques,
-          and how to read the water. I can also share
-          tips from my tournament experience.
-        </p>
-
-        <a href="mailto:Aaronli@moonshotacademy.cn?subject=Fishing%20with%20Aaron">
-          Let's go fishing &rarr;
-        </a>
+        <p>Learn casting, tackle and lure selection, and how to read the water. I can also share tips from my tournament experience.</p>
+        <a href="mailto:Aaronli@moonshotacademy.cn?subject=Fishing%20with%20Aaron">Let's go fishing &rarr;</a>
       </article>
-
-      <article class="card">
-        <span class="number">02 / RESEARCH</span>
-
+      <article class="help-card">
+        <p class="label">02 / Research</p>
         <h3>Research Project Support</h3>
-
-        <p>
-          Turn your curiosity into a research project.
-          I can help with research questions, experimental
-          design, data collection, and presentations.
-        </p>
-
-        <a href="mailto:Aaronli@moonshotacademy.cn?subject=Research%20Project%20Support">
-          Discuss your project &rarr;
-        </a>
+        <p>Turn your curiosity into a research project with help on research questions, experimental design, data collection, and presentations.</p>
+        <a href="mailto:Aaronli@moonshotacademy.cn?subject=Research%20Project%20Support">Discuss your project &rarr;</a>
       </article>
-
-      <article class="card">
-        <span class="number">03 / SPORTS</span>
-
+      <article class="help-card">
+        <p class="label">03 / Sports</p>
         <h3>Ultimate Frisbee Practice</h3>
-
-        <p>
-          Practice throwing, catching, positioning,
-          and basic tactics. Beginners and experienced
-          players are both welcome.
-        </p>
-
-        <a href="mailto:Aaronli@moonshotacademy.cn?subject=Ultimate%20Frisbee%20Practice">
-          Let's practice &rarr;
-        </a>
+        <p>Practice throwing, catching, positioning, and basic tactics. Beginners and experienced players are both welcome.</p>
+        <a href="mailto:Aaronli@moonshotacademy.cn?subject=Ultimate%20Frisbee%20Practice">Let's practice &rarr;</a>
       </article>
-
     </div>
   </section>
-
 </main>
-
-<footer>
-  &copy; 2026 Aaron Li. All rights reserved.
-</footer>
-
+<footer class="page-footer"><span>&copy; 2026 Aaron Li.</span><a href="./index.html">&larr; Back to portfolio</a></footer>
 </body>
 </html>
