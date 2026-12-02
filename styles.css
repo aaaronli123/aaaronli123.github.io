@@ -4,3 +4,12 @@
 @media(max-width:900px){.hero,main{width:calc(100% - 56px)}.hero,.about,.project{gap:32px}.hero{min-height:auto}.about,.projects{padding-block:64px}.intro nav{margin-bottom:12px}.intro nav a{padding:8px 12px}.project{padding-block:44px}}
 @media(max-width:650px){.hero,main{width:calc(100% - 40px)}.hero,.about,.project{grid-template-columns:1fr;gap:28px}.hero{padding:24px 0 44px}.intro{gap:20px}.intro nav{gap:5px;margin-bottom:16px}.hero>img{aspect-ratio:4/5;max-height:520px}.about,.projects{padding-block:48px}.about>img{aspect-ratio:4/3}.project{padding-block:36px}.results{grid-template-columns:1fr;gap:12px}.stats{padding:20px;gap:12px}.stats dd{font-size:.75rem}.stats dt{font-size:clamp(1.2rem,5vw,1.9rem)}.knot-images img{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.intro nav a:last-child {
+  background: transparent;
+  color: var(--ink);
+}
+
+.intro nav a:last-child:hover {
+  background: var(--panel);
+  color: var(--green);
+}
