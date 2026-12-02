@@ -5,20 +5,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aaron Li — Portfolio</title>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
+
+<style>
+/* Unified navigation styles */
+.hero .intro nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: clamp(12px, 3vw, 32px);
+  flex-wrap: wrap;
+}
+
+.hero .intro nav a,
+.hero .intro nav a:last-child {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  color: #26332E !important;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 18px;
+  border: none !important;
+  border-radius: 8px;
+  box-shadow: none !important;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.hero .intro nav a:hover,
+.hero .intro nav a:last-child:hover {
+  background: #EDEFE8 !important;
+  color: #183C34 !important;
+}
+
+.hero .intro nav a::before,
+.hero .intro nav a::after {
+  display: none !important;
+  content: none !important;
+}
+
+@media (max-width: 600px) {
+  .hero .intro nav {
+    gap: 8px;
+  }
+
+  .hero .intro nav a,
+  .hero .intro nav a:last-child {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}
+</style>
+
 </head>
 <body>
 
 <header class="hero">
   <div class="intro">
+
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
-      <a href="contact.html">Contact</a>
+      <a href="./contact.html">Contact</a>
     </nav>
+
     <h1>Aaron Li <span lang="zh">李知行</span></h1>
+
     <p>Student, angler, and curious observer of aquatic life. I explore fish ecology and the connections between people and water.</p>
+
   </div>
+
   <img src="hero.png" alt="Aaron holding a largemouth bass and fishing rod">
 </header>
 
@@ -27,7 +85,9 @@
   <section id="about" class="about">
     <div>
       <p class="label">01 / About</p>
+
       <h2>An angler with questions.</h2>
+
       <p>I’m Aaron Li, also known as Zhixing Li, a student at Moonshot Academy in Beijing. I started fishing when I was three. What began as the excitement of catching a fish gradually became a curiosity about the life beneath the surface.</p>
 
       <p>Competing in bass tournaments across China has taught me to observe closely, adapt when conditions change, and stay patient when my predictions fail. These habits shape how I approach research, from testing fishing knots to examining juvenile fish diets at the University of Florida’s Student Science Training Program.</p>
@@ -47,12 +107,15 @@
     </div>
 
     <img src="about.png" alt="Aaron holding a bass beside a pond">
+
   </section>
 
   <section id="projects" class="projects">
 
     <p class="label">02 / Selected projects</p>
+
     <h2>From observation to investigation.</h2>
+
     <p>Three ways I’ve explored the questions fishing has raised—and shared what I’ve learned.</p>
 
     <article class="project">
@@ -65,8 +128,11 @@
 
       <div>
         <p class="label">01 / Aquatic ecology / UF SSTP</p>
+
         <h3>What Are Juvenile Fish Eating?</h3>
+
         <h4>Seasonal Diet Overlap Along Florida’s Nature Coast</h4>
+
         <p class="role">Student researcher</p>
 
         <p>At the University of Florida’s Student Science Training Program, I examined stomach contents from juvenile sportfish and forage fish collected along Florida’s Nature Coast. By identifying prey and comparing diets across seasons and habitats, I explored how these fish use food resources as warmer winters reshape coastal communities.</p>
@@ -84,8 +150,11 @@
 
       <div>
         <p class="label">02 / Independent study / Fishing mechanics</p>
+
         <h3>Which Knot Holds Up?</h3>
+
         <h4>Testing Snell and Palomar Knots</h4>
+
         <p class="role">Experiment designer and tester</p>
 
         <p>A knot that performs well in a clean pulling test may behave differently after repeated contact with fishing tackle. Using more than 1,000 trials, I compared Snell and Palomar knots under tension, abrasion, and repeated bullet weight contact to investigate how fishing conditions change their performance.</p>
@@ -97,6 +166,7 @@
       </div>
 
       <div class="results">
+
         <div>
           <p class="label">Clean tensile testing</p>
           <p>The Palomar was about 34% stronger in clean tensile testing.</p>
@@ -106,6 +176,7 @@
           <p class="label">Strength retained after abrasion</p>
           <p>The Snell retained about 96% of its initial strength, compared with about 50% for the Palomar.</p>
         </div>
+
       </div>
 
       <p class="tags">Results from my experimental fishing line and knot performance tests.</p>
@@ -115,34 +186,45 @@
     <article class="project outreach">
 
       <div class="fishing-photo">
+
         <p class="label">Ultimate frisbee and fishing outreach</p>
+
         <img src="outreach.png" alt="Aaron fishing from a boat">
+
       </div>
 
       <div>
         <p class="label">03 / Community / Fishing outreach</p>
+
         <h3>Sharing What the Water Teaches</h3>
+
         <h4>Fishing Education and Science Communication</h4>
+
         <p class="role">Video creator and volunteer instructor</p>
 
         <p>I translate lessons from fishing and research into explanations that beginners can use. Through more than 40 educational videos on Douyin, I’ve shared fishing techniques and environmental observations with an audience totaling over 400,000 views. At UF’s Fishing for Success program, I also helped teach more than 100 children how to fish.</p>
 
         <p class="tags">My aim is to help others enjoy fishing while becoming more attentive to the environments around them.</p>
+
       </div>
 
       <dl class="stats">
+
         <div>
           <dt>40+</dt>
           <dd>educational videos</dd>
         </div>
+
         <div>
           <dt>400,000+</dt>
           <dd>total views</dd>
         </div>
+
         <div>
           <dt>100+</dt>
           <dd>children taught</dd>
         </div>
+
       </dl>
 
     </article>
