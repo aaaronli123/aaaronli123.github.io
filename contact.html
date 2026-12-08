@@ -5,11 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111311">
 <title>Contact — Aaron Li</title>
-<link rel="stylesheet" href="styles.css?v=dark1">
+<link rel="stylesheet" href="styles.css?v=fish1">
+<link rel="icon" type="image/svg+xml" href="bass.svg">
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="./index.html">Aaron Li.</a>
+  <a class="fish-brand" href="./index.html" aria-label="Aaron Li — Home"><img src="bass.svg" alt="" width="64" height="34"></a>
   <nav class="site-nav" aria-label="Main navigation">
     <a href="./index.html">Home</a>
     <a href="./index.html#about">About</a>
@@ -52,7 +53,21 @@
       </article>
     </div>
   </section>
+  <section class="bass-section" aria-labelledby="bass-title">
+    <p class="label">05 / A little underwater world</p>
+    <h2 id="bass-title">Catch me if you can.</h2>
+    <p class="lead">Click or tap the bass to catch and release it, and discover a little more about life underwater.</p>
+    <div class="pond-toolbar"><span>Catch &amp; release</span><span id="catch-count">Released: 0</span></div>
+    <div class="pond" id="pond">
+      <button class="bass-target" id="bass-target" type="button" aria-label="Catch and release the bass"><img src="bass.svg" alt=""></button>
+      <div class="pond-plants" aria-hidden="true"></div>
+    </div>
+    <div class="pond-controls"><button id="pause-fish" type="button" aria-pressed="false">Pause swimming</button><button id="reset-fish" type="button">Reset</button></div>
+    <p id="fish-fact" class="fish-fact" role="status">Tip: the bass may dart away when your pointer approaches.</p>
+    <noscript>Enable JavaScript to play the catch-and-release game.</noscript>
+  </section>
 </main>
 <footer class="page-footer"><span>&copy; 2026 Aaron Li.</span><a href="./index.html">&larr; Back to portfolio</a></footer>
+<script src="fish.js" defer></script>
 </body>
 </html>
