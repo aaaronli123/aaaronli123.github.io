@@ -3,86 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111311">
-<title>Aaron Li — Portfolio</title>
-<link rel="stylesheet" href="styles.css?v=fish1">
+<meta name="theme-color" content="#0a211e">
+<title>Aaron Li — Angling & Aquatic Ecology</title>
+<link rel="stylesheet" href="styles.css?v=field4">
 <link rel="icon" type="image/svg+xml" href="bass.svg">
 </head>
-<body>
-<header class="hero">
-  <div class="intro">
-    <nav aria-label="Main navigation">
-      <a class="fish-brand" href="./index.html" aria-label="Aaron Li — Home"><img src="bass.svg" alt="" width="64" height="34"></a>
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="./contact.html">Contact</a>
-    </nav>
-    <p class="eyebrow">Student / Angler / Researcher</p>
-    <h1>Aaron Li <span lang="zh">李知行</span></h1>
-    <p>Student, angler, and curious observer of aquatic life. I explore fish ecology and the connections between people and water.</p>
-    <a class="explore" href="#projects">Explore my work &rarr;</a>
-  </div>
-  <img src="hero.png" alt="Aaron holding a largemouth bass and fishing rod">
+<body><nav id="top"><a class="brand" href="./index.html"><img src="bass.svg" alt=""> Aaron Li</a><a href="./index.html#about">About</a><a href="./index.html#projects">Work</a><a class="pill" href="./contact.html">Contact ↗</a></nav>
+<header>
+<div class="cover">
+<svg aria-hidden="true" viewBox="0 0 700 800" preserveAspectRatio="xMidYMid slice" id="depth"></svg>
+<div class="copy"><small><b>●</b> Beijing, China　 /　 李知行</small>
+<h1>Aaron <i>Li</i></h1>
+<h3>Competitive angler.<br>Student of aquatic ecology.</h3>
+<p>I started with a fishing rod. These days I also use a microscope to find out what fish eat and how their world is changing.</p>
+<a class="pill" href="#projects">Explore my work　 ↓</a> <a class="play" href="./contact.html#game">Catch a bass ↗</a></div>
+</div>
+<figure class="gallery" data-images="about.png|hero.png|outreach.png" data-labels="Largemouth bass|A catch in cold weather|On the boat">
+<img src="about.png" alt="Aaron with a largemouth bass" fetchpriority="high">
+<figcaption><span aria-live="polite">01 / 03　 Largemouth bass</span><button aria-label="Previous photo">←</button><button aria-label="Next photo">→</button></figcaption></figure>
 </header>
 <main>
-  <section id="about" class="about">
-    <div>
-      <p class="label">01 / About</p>
-      <h2>An angler with questions.</h2>
-      <p>I’m Aaron Li, also known as Zhixing Li, a student at Moonshot Academy in Beijing. I started fishing when I was three. What began as the excitement of catching a fish gradually became a curiosity about the life beneath the surface.</p>
-      <p>Competing in bass tournaments across China has taught me to observe closely, adapt when conditions change, and stay patient when my predictions fail. These habits shape how I approach research, from testing fishing knots to examining juvenile fish diets at the University of Florida’s Student Science Training Program.</p>
-      <p>I enjoy sharing what I learn through fishing videos and teaching beginners. Away from the water, I play ultimate frisbee with Artemis, my school team, where I’ve learned how much a group depends on trust and on making room for others to contribute.</p>
-      <p class="label interests">Interests &amp; skills</p>
-      <ul class="skills"><li>Aquatic ecology</li><li>Fish behavior</li><li>Experimental design</li><li>Science communication</li><li>Competitive fishing</li><li>Ultimate frisbee</li></ul>
-    </div>
-    <img src="about.png" alt="Aaron holding a bass beside a pond" loading="lazy">
-  </section>
-  <section id="projects" class="projects">
-    <p class="label">02 / Selected projects</p>
-    <h2>From observation to investigation.</h2>
-    <p>Three ways I’ve explored the questions fishing has raised—and shared what I’ve learned.</p>
-    <article class="project">
-      <div class="collage">
-        <img src="lab1.png" alt="Fish research workstation" loading="lazy">
-        <img src="lab2.png" alt="Sample preparation" loading="lazy">
-        <img src="lab3.png" alt="Close-up of a stomach content sample" loading="lazy">
-      </div>
-      <div>
-        <p class="label">01 / Aquatic ecology / UF SSTP</p>
-        <h3>What Are Juvenile Fish Eating?</h3>
-        <h4>Seasonal Diet Overlap Along Florida’s Nature Coast</h4>
-        <p class="role">Student researcher</p>
-        <p>At the University of Florida’s Student Science Training Program, I examined stomach contents from juvenile sportfish and forage fish collected along Florida’s Nature Coast. By identifying prey and comparing diets across seasons and habitats, I explored how these fish use food resources as warmer winters reshape coastal communities.</p>
-        <p class="tags">Species identification<br>Microscopy observations<br>Diet comparison</p>
-      </div>
-    </article>
-    <article class="project knot">
-      <div>
-        <p class="label">02 / Independent study / Fishing mechanics</p>
-        <h3>Which Knot Holds Up?</h3>
-        <h4>Testing Snell and Palomar Knots</h4>
-        <p class="role">Experiment designer and tester</p>
-        <p>A knot that performs well in a clean pulling test may behave differently after repeated contact with fishing tackle. Using more than 1,000 trials, I compared Snell and Palomar knots under tension, abrasion, and repeated bullet weight contact to investigate how fishing conditions change their performance.</p>
-      </div>
-      <div class="knot-images"><img src="knot.png" alt="Close-up of a tested knot" loading="lazy"><img src="knots.png" alt="Snell and Palomar hook knot diagrams" loading="lazy"></div>
-      <div class="results">
-        <div><p class="label">Clean tensile testing</p><p>The Palomar was about 34% stronger in clean tensile testing.</p></div>
-        <div><p class="label">Strength retained after abrasion</p><p>The Snell retained about 96% of its initial strength, compared with about 50% for the Palomar.</p></div>
-      </div>
-      <p class="tags">Results from my experimental fishing line and knot performance tests.</p>
-    </article>
-    <article class="project outreach">
-      <div class="fishing-photo"><p class="label">Ultimate frisbee and fishing outreach</p><img src="outreach.png" alt="Aaron fishing from a boat" loading="lazy"></div>
-      <div>
-        <p class="label">03 / Community / Fishing outreach</p>
-        <h3>Sharing What the Water Teaches</h3>
-        <h4>Fishing Education and Science Communication</h4>
-        <p class="role">Video creator and volunteer instructor</p>
-        <p>I translate lessons from fishing and research into explanations that beginners can use. Through more than 40 educational videos on Douyin, I’ve shared fishing techniques and environmental observations with an audience totaling over 400,000 views. At UF’s Fishing for Success program, I also helped teach more than 100 children how to fish.</p>
-        <p class="tags">My aim is to help others enjoy fishing while becoming more attentive to the environments around them.</p>
-      </div>
-      <dl class="stats"><div><dt>40+</dt><dd>educational videos</dd></div><div><dt>400,000+</dt><dd>total views</dd></div><div><dt>100+</dt><dd>children taught</dd></div></dl>
-    </article>
-  </section>
-</main>
-<footer class="page-footer"><span>&copy; 2026 Aaron Li.</span><a href="./contact.html">Get in touch &rarr;</a></footer>
-</body>
-</html>
+<section id="about"><div><small>01　/　About me</small><h2>Reading<br>the <i>water.</i></h2></div>
+<div><p class="lead">In a bass tournament, I have minutes to decide where to cast. In the lab, I can spend hours figuring out what one fish swallowed.</p>
+<p>I’m Zhixing Li, a student at Moonshot Academy in Beijing. I’ve competed in more than 15 national fishing tournaments across China. I keep coming back to the same question. When the bite changes, what happened underwater?</p>
+<p>That question took me to Florida’s Nature Coast. Back home, I design experiments, make fishing videos and captain Artemis, my school’s ultimate frisbee team.</p>
+<details><summary>Interests &amp; skills</summary>Aquatic ecology · Fish behavior · Experimental design · Science communication · Competitive fishing · Ultimate frisbee</details></div></section>
+<section id="projects"><small>02　/　Selected work</small><h2>Field <i>notes.</i></h2>
+<article>
+<figure class="gallery" data-images="lab1.png|lab2.png|lab3.png" data-labels="Research station|Sample preparation|Stomach contents">
+<img src="lab1.png" alt="Fish research workstation" loading="lazy"><figcaption><span aria-live="polite">01 / 03　 Research station</span><button aria-label="Previous lab photo">←</button><button aria-label="Next lab photo">→</button></figcaption></figure>
+<div><small>01　/　University of Florida · SSTP</small><h3>What are juvenile fish eating?</h3>
+<p>As winters warm, subtropical fish are moving farther north along Florida’s Nature Coast. Are they eating the same prey as the fish already there?</p>
+<p>At the University of Florida’s Student Science Training Program, I identified and weighed prey from juvenile sportfish and forage fish. I compared diets across seasons and between spring-fed refuges and nearby control sites.</p>
+<details><summary>What can diet overlap tell us?</summary>Finding the same shrimp in two stomachs shows that the fish share a food source. To argue that they compete for it, I’d also need evidence that the shrimp are in short supply.</details></div>
+</article>
+<article><figure class="gallery" data-images="knot.png|knots.png" data-labels="Tested knot|Snell and Palomar"><img src="knot.png" alt="A knot under examination" loading="lazy"><figcaption><span aria-live="polite">01 / 02　 Tested knot</span><button aria-label="Previous knot photo">←</button><button aria-label="Next knot photo">→</button></figcaption></figure>
+<div><small>02　/　Independent study</small><h3>Which knot holds up?</h3>
+<p>Across 1,000+ trials, I tested Snell and Palomar knots under tension, abrasion and repeated contact with a sliding weight. Change the test below to see how the result shifts.</p>
+<div id="tests"><button aria-pressed="true">After abrasion</button><button aria-pressed="false">Clean pull</button></div>
+<div id="chart" aria-live="polite"><p>Strength retained after abrasion</p><div>Snell <b>96%</b></div><hr style="width:96%"><div>Palomar <b>50%</b></div><hr style="width:50%"></div></div></article>
+<article><img src="outreach.png" alt="Aaron fishing from a boat" loading="lazy"><div><small>03　/　Community</small><h3>Teaching the first cast.</h3><p>At UF’s Fishing for Success program, I helped more than 100 children learn to fish. Online, I break down what I see on the water into techniques beginners can try on their next trip.</p>
+<dl><div><dt>40+</dt><dd>Douyin videos</dd></div><div><dt>400k+</dt><dd>Video views</dd></div><div><dt>100+</dt><dd>Kids taught</dd></div></dl><a class="pill" href="./contact.html">Learn with me ↗</a></div></article>
+</section></main>
+<footer><a href="./contact.html">Get in <i>touch ↗</i></a><a href="#top">Back to top ↑</a></footer>
+<script>
+const depth=document.querySelector('#depth');
+for(let j=0;j<42;j++){
+ let d='';
+ for(let a=0;a<6.31;a+=.04){
+ const r=(40+j*14)*(1+.11*Math.sin(a*3+j*.055)+.06*Math.sin(a*6));
+ d+=(d?'L':'M')+(520+r*Math.cos(a))+','+(670+r*.81*Math.sin(a))
+ }
+ depth.insertAdjacentHTML('beforeend','<path d="'+d+'Z"/>')
+}
+document.querySelectorAll('figure').forEach(f=>{
+ let n=0,src=f.dataset.images.split('|'),labels=f.dataset.labels.split('|'),img=f.querySelector('img');
+ f.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{
+ n=(n+(i?1:-1)+src.length)%src.length;
+ img.src=src[n];img.alt=labels[n];img.style.objectFit=src[n]==='knots.png'?'contain':'cover';
+ f.querySelector('span').textContent='0'+(n+1)+' / 0'+src.length+'　'+labels[n]
+ })
+});
+const chart=document.querySelector('#chart'),buttons=document.querySelectorAll('#tests button');
+buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ chart.querySelector('p').textContent=i?'Clean tensile strength relative to Snell (100%)':'Strength retained after abrasion';
+ const values=i?[100,134]:[96,50];
+ chart.querySelectorAll('b').forEach((x,n)=>x.textContent=values[n]+'%');
+ chart.querySelectorAll('hr').forEach((x,n)=>x.style.width=values[n]/(i?1.34:1)+'%')
+})
+</script></body></html>
